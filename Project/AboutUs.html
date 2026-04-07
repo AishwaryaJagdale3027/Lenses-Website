@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      /* MAIN BACKGROUND */
+      main {
+        margin-top: 4%;
+        padding: 60px 80px;
+        background: #f0f0db; /* light warm bg */
+        color: #30364f;
+        line-height: 1.7;
+      }
+
+      /* SECTION SPACING */
+      .about,
+      .about-vision,
+      .about-mission,
+      .about-choose,
+      .about-promise {
+        max-width: 900px;
+        margin: 0 auto 50px;
+      }
+
+      /* HEADINGS */
+      h2 {
+        text-align: center;
+        color: #30364f;
+        font-size: 42px;
+        margin-bottom: 20px;
+      }
+
+      h3 {
+        text-align: center;
+        color: #30364f;
+        font-size: 26px;
+        margin-bottom: 15px;
+        position: relative;
+      }
+
+      /* UNDERLINE ACCENT */
+      h3::after {
+        content: "";
+        width: 60px;
+        height: 3px;
+        background: #e1d9bc; /* warm highlight */
+        display: block;
+        margin: 8px auto 0;
+        border-radius: 5px;
+      }
+
+      /* TEXT */
+      p {
+        font-size: 15px;
+        color: #020202; /* soft text */
+        text-align: justify;
+      }
+
+      /* LIST RESET */
+      ul {
+        list-style: none;
+        padding: 0;
+        margin-top: 15px;
+      }
+
+      /* CARD STYLE LIST ITEMS */
+      .about-mission li,
+      .about-choose li {
+        background: #fff;
+        margin: 10px 0;
+        padding: 14px 18px;
+        border-radius: 12px;
+        border-left: 5px solid #e1d9bc;
+        box-shadow: 0 4px 10px rgba(48, 54, 79, 0.08);
+        font-size: 14px;
+        color: #30364f;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        transition: 0.3s;
+      }
+
+      /* HOVER EFFECT */
+      .about-mission li:hover,
+      .about-choose li:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 6px 16px rgba(48, 54, 79, 0.15);
+        border-left: 5px solid #30364f;
+      }
+
+      /* PROMISE BOX */
+      .about-promise {
+        margin-top: 15%;
+        margin-bottom: -25%;
+        background: #fff;
+        padding: 25px;
+        border-radius: 14px;
+        box-shadow: 0 4px 12px rgba(48, 54, 79, 0.1);
+        border-top: 4px solid #e1d9bc;
+        text-align: center;
+      }
+
+      /* HOVER FOR PROMISE */
+      .about-promise:hover {
+        box-shadow: 0 8px 20px rgba(48, 54, 79, 0.15);
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 768px) {
+        main {
+          padding: 40px 20px;
+        }
+
+        h2 {
+          font-size: 32px;
+        }
+
+        h3 {
+          font-size: 22px;
+        }
+
+        p {
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HEADER PART-->
+    <header>
+      <nav class="navbar flex between wrapper">
+        <a href="#" class="logo">Lenses.</a>
+        <!-- DESKTOP MENU -->
+        <ul class="nav-links flex">
+          <li><a href="./Home.html">Home</a></li>
+          <li><a href="./AboutUs.html">About</a></li>
+          <li><a href="./ContactUs.html">Contact</a></li>
+          <li class="dropdown nav-links flex">
+            <a href="">Categories</a>
+            <ul class="dropdown-menu">
+              <li><a href="./EyeGlasses.html">EyeGlasses</a></li>
+              <li><a href="./SunGlasses.html">SunGlasses</a></li>
+              <li><a href="./ContactLense.html">Contact Lenses</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="icons flex">
+          <a href="#" class="cart-icon">
+            <i
+              class="fa-solid fa-cart-arrow-down icon"
+              style="color: rgb(183, 196, 219)"
+            ></i>
+            <span class="cart-Counter">0</span>
+          </a>
+
+          <a href="Login.html" class="login">
+            <i
+              class="fa-solid fa-circle-user icon"
+              style="color: rgb(208, 215, 228)"
+            ></i>
+          </a>
+
+          <a href="#" class="hamburger">
+            <i
+              class="fa-solid fa-bars icon"
+              style="color: rgb(183, 196, 219)"
+            ></i>
+          </a>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <ul class="mobile-menu">
+          <li>
+            <a href="#" class="login2">
+              <i
+                class="fa-solid fa-circle-user"
+                style="color: rgb(4, 7, 14)"
+              ></i>
+            </a>
+          </li>
+          <li><a href="./Home.html">Home</a></li>
+          <li><a href="./AboutUs.html">About</a></li>
+          <li><a href="./ContactUs.html">Contact</a></li>
+          <li class="dropdown nav-links flex">
+            <a href="">Categories</a>
+            <ul class="dropdown-menu">
+              <li><a href="./EyeGlasses.html">EyeGlasses</a></li>
+              <li><a href="./SunGlasses.html">SunGlasses</a></li>
+              <li><a href="./ContactLense.html">Contact Lenses</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- MAIN SECTION -->
+    <main>
+      <div></div>
+      <div class="about">
+        <h2>About Us</h2>
+        <p>
+          At Specs Store, we believe that great vision should never come at the
+          cost of style. Our mission is to provide high-quality eyewear that not
+          only helps you see better but also helps you look your best. We offer
+          a wide range of spectacles, sunglasses, and blue-light protection
+          glasses designed to suit every face shape, personality, and lifestyle.
+          Whether you're looking for a classic, modern, or bold look, we've got
+          something just for you. Specs Store started with a simple idea — to
+          make stylish and high-quality eyewear accessible to everyone. We
+          noticed that finding the perfect pair of glasses was often expensive
+          or limited in choice. That's why we created a platform where fashion
+          meets function, without compromising on quality or affordability. From
+          a small beginning to serving customers across different regions, our
+          journey has been driven by passion, innovation, and trust.
+        </p>
+      </div>
+      <div class="about-vision">
+        <h3>Our Vision</h3>
+        <p>
+          To become a trusted destination for eyewear by combining comfort,
+          style, and affordability in every product we offer. We use
+          high-quality materials and advanced lens technology to ensure clarity
+          and long-lasting performance. Each product goes through a quality
+          check before it reaches you, so you can shop with confidence.
+        </p>
+      </div>
+      <div class="about-mission">
+        <h3>Our Mission</h3>
+        <ul>
+          <li>Deliver high-quality eyewear at affordable prices</li>
+          <li>Provide stylish designs for every age and preference</li>
+          <li>Ensure customer satisfaction with reliable service</li>
+        </ul>
+      </div>
+      <div class="about-choose">
+        <h3>Why Choose Us?</h3>
+        <ul>
+          <li>Premium quality lenses and frames</li>
+          <li>Trendy and comfortable designs</li>
+          <li>Affordable pricing</li>
+          <li>Easy online shopping experience</li>
+          <li>Fast and reliable delivery</li>
+        </ul>
+        <div class="about-promise">
+          <h3>Our Promise</h3>
+          <p>
+            We are committed to helping you see clearly and confidently. Every
+            pair of glasses we offer is crafted with care, keeping your comfort
+            and style in mind.
+          </p>
+        </div>
+      </div>
+    </main>
+    <!-- FOOTER PART -->
+    <footer>
+      <div class="footer-container">
+        <div class="flex-wrapper">
+          <div class="footer-wrapper">
+            <a href="" class="logo2">Lenses.</a>
+            <p class="para">
+              Premium eyeglasses, sunglasses, and lenses<br />
+              designed for comfort and clarity.
+            </p>
+            <div class="flex gap-2" style="gap: 2rem">
+              <a href="https://x.com/?lang=en-in" class="social-icons">
+                <i
+                  class="fa-brands fa-x-twitter"
+                  style="color: rgb(32, 38, 49)"
+                ></i>
+              </a>
+              <a href="" class="social-icons">
+                <i
+                  class="fa-brands fa-instagram"
+                  style="color: rgb(32, 38, 49)"
+                ></i>
+              </a>
+              <a href="" class="social-icons">
+                <i
+                  class="fa-brands fa-facebook-f"
+                  style="color: rgb(32, 38, 49)"
+                ></i>
+              </a>
+              <a href="" class="social-icons">
+                <i
+                  class="fa-brands fa-google-plus-g"
+                  style="color: rgb(32, 38, 49)"
+                ></i>
+              </a>
+            </div>
+          </div>
+          <div class="footer-list">
+            <div>
+              <ul>
+                <li><h4>Our Categories</h4></li>
+                <li><a href="#" class="footer-link">Eye Glasses</a></li>
+                <li><a href="#" class="footer-link">Sun Glasses</a></li>
+                <li><a href="#" class="footer-link">Kids Glasses</a></li>
+                <li><a href="#" class="footer-link">Contact Lenses</a></li>
+                <li><a href="#" class="footer-link">Special Power</a></li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li><h4>Services</h4></li>
+                <li><a href="#" class="footer-link">Store Locator</a></li>
+                <li><a href="#" class="footer-link">Buying Guide</a></li>
+                <li><a href="#" class="footer-link">Frame Size</a></li>
+                <li><a href="#" class="footer-link">Special Offers</a></li>
+              </ul>
+            </div>
+            <div>
+              <ul>
+                <li><h4>Company</h4></li>
+                <li><a href="#" class="footer-link">We Are Hiring</a></li>
+                <li><a href="#" class="footer-link">FAQ's</a></li>
+                <li><a href="#" class="footer-link">About Us</a></li>
+                <li><a href="#" class="footer-link">Contact</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="Commonfn.js"></script>
+  </body>
+</html>

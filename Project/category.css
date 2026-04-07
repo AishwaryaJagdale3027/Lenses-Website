@@ -1,0 +1,339 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  /* removing default margin and padding */
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto Condensed", sans-serif;
+}
+:root {
+  /* for colors creating variables */
+  --dark-head: #30364f;
+  --light-blue: #acbac4;
+  --light-gray: #e1d9bc;
+  --smoke-white: #f0f0db;
+  --pure-white: #fff;
+}
+body {
+  background-color: var(--smoke-white);
+}
+
+/* BASIC STYLING */
+a {
+  /* removing underline and set size for anchor */
+  font-size: 1.1rem;
+  text-decoration: none;
+  color: var(--smoke-white);
+}
+.flex {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.between {
+  justify-content: space-between;
+}
+ul {
+  gap: 2.5rem;
+}
+li {
+  /* li bullets remove  */
+  list-style: none;
+}
+/* Wrapper class for adjust all content in align from left and right*/
+.wrapper {
+  max-width: 1400px;
+  margin: auto;
+  /* right and left space padding inline when screen size is small */
+  padding-inline: 1.5rem;
+}
+
+/* HEADER STYLING */
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0px;
+  z-index: 1000;
+  max-width: 100%;
+  background-color: var(--dark-head);
+  min-height: 8vh;
+}
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--light-blue);
+}
+.login {
+  display: inline-block;
+}
+.icons {
+  gap: 10px;
+}
+.icon {
+  font-size: 30px;
+}
+.category {
+  height: 30px;
+  border-radius: 1.1rem;
+  background-color: var(--dark-head);
+  color: var(--smoke-white);
+  box-shadow: rgba(255, 250, 250, 0.485) (0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+.category:hover {
+  background: var(--light-blue);
+  color: black;
+}
+.dropdown {
+  position: relative;
+}
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: var(--dark-head);
+  list-style: none;
+  padding: 12px 0;
+  min-width: 190px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px var(--dark-head);
+}
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.dropdown-menu a {
+  display: block;
+  padding: 10px 22px;
+  color: var(--pure-white);
+  text-decoration: none;
+}
+.dropdown-menu a:hover {
+  background: var(--light-blue);
+  color: var(--smoke-white);
+}
+.cart-icon {
+  position: relative;
+}
+.cart-Counter {
+  position: absolute;
+  top: 50%;
+  right: -10px;
+  font-size: 12px;
+  width: 20px;
+  /* for circle shape */
+  border-radius: 50%;
+  background: var(--smoke-white);
+  color: var(--dark-head);
+  text-align: center;
+  line-height: 20px;
+}
+
+.hamburger {
+  display: none;
+}
+
+.mobile-menu {
+  display: none;
+}
+/* link in nav bar hover effect*/
+a:hover {
+  font-size: 1.4rem;
+}
+
+/* MAIN SECTION STYLE */
+.headings {
+  margin-top: 100px;
+  text-align: center;
+  color: #30364f;
+}
+
+.eyeGlass-section {
+  margin: 50px;
+}
+.eyeglass-images img {
+  display: flex;
+  margin: auto;
+  width: 322px;
+  height: 200px;
+  border-radius: 5px;
+}
+
+.eyeGlass-row {
+  display: flex;
+  margin-top: 80px;
+  gap: 50px;
+  /*  for cards in 3 by 3 format */
+  flex-wrap: wrap;
+}
+.eyeglass-images {
+  padding: 8px;
+  height: 380px;
+  width: 400px;
+  line-height: 1.12;
+  background: #fff;
+  border: 2px solid #30364f;
+  border-radius: 30px;
+  box-shadow: 10px 10px 1px 1px #30364f2d;
+  transition: all 0.3s;
+}
+.eyeglass-images:hover {
+  transform: scale(1.1);
+}
+
+.img-prop {
+  padding: 2%;
+  text-align: center;
+  max-width: 200px;
+  margin: 0 auto;
+}
+.btn-add {
+  background-color: #30364f;
+  color: white;
+  transform: scale(0.98);
+  padding: 5px;
+  height: 40px;
+  font-size: 16px;
+  width: 80%;
+  border-radius: 12px;
+}
+.star-container {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #1b1f2c;
+}
+
+.img-description {
+  font-size: 14px;
+  color: #30364f;
+  margin: 10px 0;
+}
+
+/* FOOTER STYLING */
+.logo2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--dark-head);
+}
+.footer-container {
+  margin-top: 10rem;
+  padding: 0 40px;
+  background: var(--light-gray);
+}
+.footer-wrapper {
+  /* flex: 1; */
+  position: absolute;
+  left: 40px;
+}
+.flex-wrapper {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  position: relative;
+}
+.flex-wrapper ul li {
+  margin: 0.5rem 0;
+}
+.footer-list {
+  margin-left: 180px;
+  display: flex;
+  gap: 100px;
+}
+h4 {
+  font-size: 18px;
+  color: var(--dark-head);
+}
+.footer-link {
+  color: black;
+  font-size: 14px;
+}
+.footer-link:hover {
+  color: var(--dark-head);
+}
+.social-icons {
+  background: var(--light-blue);
+  width: 3rem;
+  border-radius: 1rem;
+  font-size: 1.2rem;
+  text-align: center;
+  line-height: 3rem;
+  box-shadow: rgba(0, 0, 0, 0.1) 0 2px 1px;
+  transition: 0.3s;
+}
+.social-icons:hover {
+  background-color: var(--light-gray);
+  transform: scale(1.1);
+}
+
+@media screen and (max-width: 768px) {
+  /* hidding navlinks and login icon */
+  .nav-links,
+  .login {
+    display: none;
+  }
+  /* displaing hamburger or icon three lines icon */
+  .icons .hamburger {
+    display: block;
+  }
+  .mobile-menu {
+    display: flex;
+    /* display column wise menu */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+
+    /* now change the place of menu to center */
+    position: absolute;
+    top: 20%;
+    /* now we want to hide mobile menu so using left we hide first making left 50%- -100%*/
+    left: -100%;
+    transform: translateX(-50%);
+    width: 20rem;
+    padding: 2rem;
+    background: var(--smoke-white);
+    border: 2px solid var(--dark-head);
+    border-radius: 50px;
+    box-shadow: rgba(0, 0, 0, 0.233) 8px 8px 8px;
+    transition: all 0.5s;
+  }
+  a {
+    color: black;
+  }
+  .login2 {
+    font-size: 40px;
+  }
+  .mobile-menu.active {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  /* MAIN SECTION */
+
+  /* FOOTER STYLING */
+
+  .flex-wrapper {
+    flex-direction: column; /* stack vertically */
+    align-items: center; /* center each list */
+    text-align: center; /* center text inside */
+  }
+
+  .footer-list {
+    margin-left: 0; /* remove large left margin */
+    flex-direction: column; /* stack lists */
+    gap: 2rem; /* smaller gap */
+  }
+
+  .footer-wrapper {
+    position: static; /* avoid overlap */
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+}

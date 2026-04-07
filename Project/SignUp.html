@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="Signup.css" />
+  </head>
+  <body>
+    <div class="signup-container">
+      <h2>Create Account</h2>
+      <form id="signupform">
+        <div class="form-container">
+          <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input
+              type="text"
+              id="fullname"
+              name="fullname"
+              placeholder="Enter your full name"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter password"
+              minlength="6"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <label for="confirm-password">Confirm Password</label>
+            <input
+              type="password"
+              id="confirm-password"
+              name="confirm-password"
+              placeholder="Confirm password"
+              minlength="6"
+              required
+            />
+          </div>
+          <button id="signUp-btn" type="submit">Sign Up</button>
+          <div class="login-link">
+            Already have an account? <a href="Login.html">Login</a>
+          </div>
+        </div>
+      </form>
+      <div class="image">
+        <img src="images/heroimage2.png" style="width: 100%" />
+      </div>
+    </div>
+  </body>
+  <script src="signUp.js"></script>
+</html>
